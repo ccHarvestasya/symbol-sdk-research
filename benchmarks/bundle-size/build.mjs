@@ -11,6 +11,7 @@ import path from 'node:path';
 const root = import.meta.dirname;
 const require = createRequire(import.meta.url);
 const sdkSource = path.join(root, 'node_modules/symbol-sdk/src');
+const forkSource = path.join(root, 'node_modules/@nemnesia/symbol-sdk/src');
 const wasmEntry = path.join(root, 'node_modules/symbol-crypto-wasm-web/symbol_crypto_wasm.js');
 const shim = path.join(root, 'lib/shim.js');
 const cryptoStub = path.join(root, 'lib/crypto-stub.js');
@@ -21,7 +22,7 @@ const aliasesFor = variant => ({
 	stream: require.resolve('stream-browserify'),
 	path: require.resolve('path-browserify')
 });
-const isSdkFile = filePath => filePath.startsWith(`${sdkSource}${path.sep}`);
+const isSdkFile = filePath => [sdkSource, forkSource].some(source => filePath.startsWith(`${source}${path.sep}`));
 
 const buildWebpack = (entry, outDir, variant) => new Promise((resolve, reject) => {
 	const aliases = aliasesFor(variant);

@@ -16,7 +16,7 @@ export const packageOf = source => {
 	return parts[0].startsWith('@') ? `${parts[0]}/${parts[1]}` : parts[0];
 };
 
-const walletPackages = ['bitcore-mnemonic', 'bitcore-lib', 'lodash', 'unorm', 'bech32', 'bs58', 'base-x', 'buffer-compare', 'url', 'assert', 'punycode',
+const walletPackages = ['@scure/bip39', '@scure/base', 'bitcore-mnemonic', 'bitcore-lib', 'lodash', 'unorm', 'bech32', 'bs58', 'base-x', 'buffer-compare', 'url', 'assert', 'punycode',
 	'qs', 'util', 'object-is', 'object.assign', 'is-nan', 'side-channel', 'side-channel-list', 'side-channel-map', 'side-channel-weakmap',
 	'object-inspect', 'object-keys', 'define-properties', 'is-regex', 'safe-regex-test', 'is-arguments', 'is-generator-function'];
 const commonPackages = ['buffer', 'base64-js', 'ieee754', 'process', 'ripemd160', 'hash-base', 'readable-stream', 'stream-browserify', 'inherits',
@@ -29,7 +29,7 @@ const commonPackages = ['buffer', 'base64-js', 'ieee754', 'process', 'ripemd160'
 
 export const classify = source => {
 	const packageName = packageOf(source);
-	if ('symbol-sdk' === packageName) {
+	if (['symbol-sdk', '@nemnesia/symbol-sdk'].includes(packageName)) {
 		const file = source.slice(source.lastIndexOf('symbol-sdk/src/') + 'symbol-sdk/src/'.length);
 		return sdkGroups.find(([, pattern]) => pattern.test(file))[0];
 	}
@@ -38,7 +38,7 @@ export const classify = source => {
 	if (packageName?.startsWith('symbol-crypto-wasm'))
 		return 'WASMの接続コード';
 	if (walletPackages.includes(packageName))
-		return 'bitcore-mnemonicとその依存';
+		return 'ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存';
 	if (commonPackages.includes(packageName))
 		return 'RIPEMD-160、Buffer、streamなどの互換コード';
 	return packageName ? 'crypto-browserify・bn.js・ellipticなど' : 'エントリーとバンドラーのコード';

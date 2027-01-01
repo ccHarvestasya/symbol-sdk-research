@@ -60,7 +60,7 @@ if (!new MessageEncoder(keyPair).tryDecode(keyPair.publicKey, encoded).isDecoded
 	throw new Error('Node.jsでの暗号化の往復に失敗');
 
 const hashed = { transactionsHash: transactionsHash.toString(), payload: aggregatePayload };
-export const expected = {
+const expectedByOfficial = {
 	baseline: undefined,
 	'pub-all': { payload },
 	'pub-symbol-all': { payloadJson: facade.transactionFactory.static.toJson(transaction) },
@@ -76,4 +76,10 @@ export const expected = {
 	'int-tx-hash': hashed,
 	'int-tx-hash-verify': { ...hashed, isVerified: true },
 	'int-address-id': addressId
+};
+
+// 派生版の期待値にも、公式SDKの結果を使う
+export const expected = {
+	...expectedByOfficial,
+	...Object.fromEntries(Object.entries(expectedByOfficial).filter(([id]) => id.startsWith('pub-')).map(([id, value]) => [id.replace('pub-', 'fork-'), value]))
 };

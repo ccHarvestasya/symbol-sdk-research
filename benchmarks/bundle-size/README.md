@@ -1,6 +1,6 @@
 # バンドルサイズの計測
 
-公式 `symbol-sdk` 3.3.3のバンドルサイズを、使い方とバンドラーごとに比較する調査用のコードです。結果の考察は [STEP 1 調査報告書](../../docs/step1-report.md) にあります。
+公式 `symbol-sdk` 3.3.3と派生版 `@nemnesia/symbol-sdk` 3.3.2-pure.2のバンドルサイズを、使い方とバンドラーごとに比較する調査用のコードです。結果の考察は、公式が [STEP 1 調査報告書](../../docs/step1-report.md)、派生版が [STEP 2 機能分類](../../docs/feature-classification.md) にあります。
 
 ## 実行方法
 
@@ -15,7 +15,7 @@ node report.mjs
 
 | スクリプト | 内容 |
 | --- | --- |
-| `build.mjs` | 全120件をビルドし、`dist/` に出力する。`node build.mjs webpack/published` のように、対象を絞れる |
+| `build.mjs` | 全168件をビルドし、`dist/` に出力する。`node build.mjs webpack/published` のように、対象を絞れる |
 | `verify.mjs` | 全バンドルをブラウザで実行し、Node.jsで実行したSDKの結果と比較する |
 | `report.mjs` | サイズと内訳を集計し、`results/` に保存する |
 
@@ -23,7 +23,7 @@ node report.mjs
 
 | パス | 内容 |
 | --- | --- |
-| `entries/` | 計測する使い方ごとのエントリーコード。`pub-` は公開API、`int-` は公開されていない内部ファイルを使う |
+| `entries/` | 計測する使い方ごとのエントリーコード。`pub-` は公開API、`int-` は公開されていない内部ファイル、`fork-` は派生版の公開APIを使う |
 | `lib/scenarios.mjs` | 計測する使い方と条件の一覧 |
 | `lib/classify.mjs` | 内訳の分類規則 |
 | `results/` | 計測結果 |

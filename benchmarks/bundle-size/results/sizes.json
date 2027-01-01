@@ -47,7 +47,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 713296,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 713296,
 				"crypto-browserify・bn.js・ellipticなど": 527301,
 				"SDK: Symbolモデル（自動生成）": 183563,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 124946,
@@ -185,7 +185,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 713280,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 713280,
 				"crypto-browserify・bn.js・ellipticなど": 527168,
 				"SDK: Symbolモデル（自動生成）": 183404,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 124954,
@@ -316,7 +316,7 @@
 			},
 			"wasm": [],
 			"groups": {
-				"bitcore-mnemonicとその依存": 713447,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 713447,
 				"crypto-browserify・bn.js・ellipticなど": 526934,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 125036,
 				"エントリーとバンドラーのコード": 18390,
@@ -446,7 +446,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 713280,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 713280,
 				"crypto-browserify・bn.js・ellipticなど": 527168,
 				"SDK: Symbolモデル（自動生成）": 183404,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 124954,
@@ -582,7 +582,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 713280,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 713280,
 				"crypto-browserify・bn.js・ellipticなど": 527168,
 				"SDK: Symbolモデル（自動生成）": 183404,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 124954,
@@ -718,7 +718,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 713358,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 713358,
 				"crypto-browserify・bn.js・ellipticなど": 527192,
 				"SDK: Symbolモデル（自動生成）": 167888,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 124962,
@@ -854,7 +854,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 713277,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 713277,
 				"crypto-browserify・bn.js・ellipticなど": 527171,
 				"SDK: Symbolモデル（自動生成）": 182943,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 124954,
@@ -990,7 +990,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 713358,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 713358,
 				"crypto-browserify・bn.js・ellipticなど": 527192,
 				"SDK: Symbolモデル（自動生成）": 167888,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 124962,
@@ -1126,7 +1126,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 713358,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 713358,
 				"crypto-browserify・bn.js・ellipticなど": 527192,
 				"SDK: Symbolモデル（自動生成）": 168231,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 124962,
@@ -1544,6 +1544,187 @@
 		},
 		{
 			"bundler": "webpack",
+			"variant": "published",
+			"scenario": "fork-symbol-all",
+			"js": {
+				"raw": 255404,
+				"gzip": 39100,
+				"brotli": 31274
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 181673,
+				"SDK: その他": 22416,
+				"@noble/hashes": 19447,
+				"SDK: 署名・鍵・暗号化": 14899,
+				"エントリーとバンドラーのコード": 10328,
+				"SDK: 記述子（自動生成）": 6641
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 225629,
+				"@noble/hashes": 19447,
+				"(entry/runtime)": 10328
+			}
+		},
+		{
+			"bundler": "webpack",
+			"variant": "published",
+			"scenario": "fork-core",
+			"js": {
+				"raw": 2325,
+				"gzip": 1100,
+				"brotli": 984
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: その他": 2215,
+				"エントリーとバンドラーのコード": 110
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 2215,
+				"(entry/runtime)": 110
+			}
+		},
+		{
+			"bundler": "webpack",
+			"variant": "published",
+			"scenario": "fork-facade",
+			"js": {
+				"raw": 240769,
+				"gzip": 36208,
+				"brotli": 28938
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 181668,
+				"@noble/hashes": 19448,
+				"SDK: その他": 18609,
+				"SDK: 署名・鍵・暗号化": 14121,
+				"エントリーとバンドラーのコード": 6923
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 214398,
+				"@noble/hashes": 19448,
+				"(entry/runtime)": 6923
+			}
+		},
+		{
+			"bundler": "webpack",
+			"variant": "published",
+			"scenario": "fork-facade-sign",
+			"js": {
+				"raw": 240909,
+				"gzip": 36650,
+				"brotli": 28845
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 181795,
+				"@noble/hashes": 19398,
+				"SDK: その他": 18597,
+				"SDK: 署名・鍵・暗号化": 14259,
+				"エントリーとバンドラーのコード": 6860
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 214651,
+				"@noble/hashes": 19398,
+				"(entry/runtime)": 6860
+			}
+		},
+		{
+			"bundler": "webpack",
+			"variant": "published",
+			"scenario": "fork-models",
+			"js": {
+				"raw": 200820,
+				"gzip": 27237,
+				"brotli": 21314
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 166737,
+				"@noble/hashes": 14268,
+				"SDK: 署名・鍵・暗号化": 9799,
+				"SDK: その他": 9429,
+				"エントリーとバンドラーのコード": 587
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 185965,
+				"@noble/hashes": 14268,
+				"(entry/runtime)": 587
+			}
+		},
+		{
+			"bundler": "webpack",
+			"variant": "published",
+			"scenario": "fork-tx",
+			"js": {
+				"raw": 227709,
+				"gzip": 32152,
+				"brotli": 25242
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 181668,
+				"SDK: その他": 14953,
+				"@noble/hashes": 14387,
+				"SDK: 署名・鍵・暗号化": 9822,
+				"エントリーとバンドラーのコード": 6879
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 206443,
+				"@noble/hashes": 14387,
+				"(entry/runtime)": 6879
+			}
+		},
+		{
+			"bundler": "webpack",
+			"variant": "published",
+			"scenario": "fork-address-id",
+			"js": {
+				"raw": 201866,
+				"gzip": 27897,
+				"brotli": 21704
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 166883,
+				"@noble/hashes": 14346,
+				"SDK: その他": 10351,
+				"SDK: 署名・鍵・暗号化": 9957,
+				"エントリーとバンドラーのコード": 329
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 187191,
+				"@noble/hashes": 14346,
+				"(entry/runtime)": 329
+			}
+		},
+		{
+			"bundler": "webpack",
+			"variant": "published",
+			"scenario": "fork-message",
+			"js": {
+				"raw": 210369,
+				"gzip": 30534,
+				"brotli": 24145
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 166906,
+				"@noble/hashes": 19382,
+				"SDK: 署名・鍵・暗号化": 14037,
+				"SDK: その他": 9667,
+				"エントリーとバンドラーのコード": 377
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 190610,
+				"@noble/hashes": 19382,
+				"(entry/runtime)": 377
+			}
+		},
+		{
+			"bundler": "webpack",
 			"variant": "assume-pure",
 			"scenario": "baseline",
 			"js": {
@@ -1576,7 +1757,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 713296,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 713296,
 				"crypto-browserify・bn.js・ellipticなど": 527301,
 				"SDK: Symbolモデル（自動生成）": 183563,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 124946,
@@ -2601,6 +2782,181 @@
 		},
 		{
 			"bundler": "webpack",
+			"variant": "assume-pure",
+			"scenario": "fork-symbol-all",
+			"js": {
+				"raw": 255404,
+				"gzip": 39100,
+				"brotli": 31274
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 181673,
+				"SDK: その他": 22416,
+				"@noble/hashes": 19447,
+				"SDK: 署名・鍵・暗号化": 14899,
+				"エントリーとバンドラーのコード": 10328,
+				"SDK: 記述子（自動生成）": 6641
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 225629,
+				"@noble/hashes": 19447,
+				"(entry/runtime)": 10328
+			}
+		},
+		{
+			"bundler": "webpack",
+			"variant": "assume-pure",
+			"scenario": "fork-core",
+			"js": {
+				"raw": 2325,
+				"gzip": 1111,
+				"brotli": 1003
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: その他": 2215,
+				"エントリーとバンドラーのコード": 110
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 2215,
+				"(entry/runtime)": 110
+			}
+		},
+		{
+			"bundler": "webpack",
+			"variant": "assume-pure",
+			"scenario": "fork-facade",
+			"js": {
+				"raw": 240984,
+				"gzip": 36382,
+				"brotli": 28833
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 181795,
+				"@noble/hashes": 19399,
+				"SDK: その他": 18599,
+				"SDK: 署名・鍵・暗号化": 14259,
+				"エントリーとバンドラーのコード": 6932
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 214653,
+				"@noble/hashes": 19399,
+				"(entry/runtime)": 6932
+			}
+		},
+		{
+			"bundler": "webpack",
+			"variant": "assume-pure",
+			"scenario": "fork-facade-sign",
+			"js": {
+				"raw": 240912,
+				"gzip": 36350,
+				"brotli": 28828
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 181795,
+				"@noble/hashes": 19399,
+				"SDK: その他": 18599,
+				"SDK: 署名・鍵・暗号化": 14259,
+				"エントリーとバンドラーのコード": 6860
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 214653,
+				"@noble/hashes": 19399,
+				"(entry/runtime)": 6860
+			}
+		},
+		{
+			"bundler": "webpack",
+			"variant": "assume-pure",
+			"scenario": "fork-models",
+			"js": {
+				"raw": 171912,
+				"gzip": 15634,
+				"brotli": 12191
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 166636,
+				"SDK: その他": 4721,
+				"エントリーとバンドラーのコード": 555
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 171357,
+				"(entry/runtime)": 555
+			}
+		},
+		{
+			"bundler": "webpack",
+			"variant": "assume-pure",
+			"scenario": "fork-tx",
+			"js": {
+				"raw": 212539,
+				"gzip": 26179,
+				"brotli": 20772
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 181545,
+				"SDK: その他": 14610,
+				"@noble/hashes": 9527,
+				"エントリーとバンドラーのコード": 6857
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 196155,
+				"@noble/hashes": 9527,
+				"(entry/runtime)": 6857
+			}
+		},
+		{
+			"bundler": "webpack",
+			"variant": "assume-pure",
+			"scenario": "fork-address-id",
+			"js": {
+				"raw": 186510,
+				"gzip": 21503,
+				"brotli": 17250
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 166660,
+				"SDK: その他": 10009,
+				"@noble/hashes": 9527,
+				"エントリーとバンドラーのコード": 314
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 176669,
+				"@noble/hashes": 9527,
+				"(entry/runtime)": 314
+			}
+		},
+		{
+			"bundler": "webpack",
+			"variant": "assume-pure",
+			"scenario": "fork-message",
+			"js": {
+				"raw": 33232,
+				"gzip": 12609,
+				"brotli": 10590
+			},
+			"wasm": [],
+			"groups": {
+				"@noble/hashes": 17257,
+				"SDK: 署名・鍵・暗号化": 13722,
+				"SDK: その他": 1892,
+				"エントリーとバンドラーのコード": 361
+			},
+			"packages": {
+				"@noble/hashes": 17257,
+				"@nemnesia/symbol-sdk": 15614,
+				"(entry/runtime)": 361
+			}
+		},
+		{
+			"bundler": "webpack",
 			"variant": "no-crypto",
 			"scenario": "pub-core",
 			"js": {
@@ -3179,7 +3535,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 918393,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 918393,
 				"crypto-browserify・bn.js・ellipticなど": 554715,
 				"SDK: Symbolモデル（自動生成）": 188340,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 134318,
@@ -3317,7 +3673,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 918369,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 918369,
 				"crypto-browserify・bn.js・ellipticなど": 554535,
 				"SDK: Symbolモデル（自動生成）": 188482,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 134100,
@@ -3448,7 +3804,7 @@
 			},
 			"wasm": [],
 			"groups": {
-				"bitcore-mnemonicとその依存": 918263,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 918263,
 				"crypto-browserify・bn.js・ellipticなど": 554104,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 133851,
 				"SDK: その他": 2432,
@@ -3579,7 +3935,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 918369,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 918369,
 				"crypto-browserify・bn.js・ellipticなど": 554535,
 				"SDK: Symbolモデル（自動生成）": 188482,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 133990,
@@ -3716,7 +4072,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 918369,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 918369,
 				"crypto-browserify・bn.js・ellipticなど": 554535,
 				"SDK: Symbolモデル（自動生成）": 188482,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 133984,
@@ -3853,7 +4209,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 918369,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 918369,
 				"crypto-browserify・bn.js・ellipticなど": 554535,
 				"SDK: Symbolモデル（自動生成）": 188482,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 133904,
@@ -3990,7 +4346,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 918369,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 918369,
 				"crypto-browserify・bn.js・ellipticなど": 554535,
 				"SDK: Symbolモデル（自動生成）": 188482,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 133928,
@@ -4127,7 +4483,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 918369,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 918369,
 				"crypto-browserify・bn.js・ellipticなど": 554535,
 				"SDK: Symbolモデル（自動生成）": 169387,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 133880,
@@ -4264,7 +4620,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 918369,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 918369,
 				"crypto-browserify・bn.js・ellipticなど": 554535,
 				"SDK: Symbolモデル（自動生成）": 169387,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 133908,
@@ -4683,6 +5039,194 @@
 		},
 		{
 			"bundler": "esbuild",
+			"variant": "published",
+			"scenario": "fork-symbol-all",
+			"js": {
+				"raw": 254052,
+				"gzip": 39214,
+				"brotli": 31221
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 187248,
+				"SDK: その他": 23493,
+				"@noble/hashes": 19285,
+				"SDK: 署名・鍵・暗号化": 15397,
+				"SDK: 記述子（自動生成）": 8201,
+				"エントリーとバンドラーのコード": 428
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 234339,
+				"@noble/hashes": 19285,
+				"(entry/runtime)": 428
+			}
+		},
+		{
+			"bundler": "esbuild",
+			"variant": "published",
+			"scenario": "fork-core",
+			"js": {
+				"raw": 2601,
+				"gzip": 1225,
+				"brotli": 1105
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: その他": 2370,
+				"エントリーとバンドラーのコード": 227,
+				"SDK: 署名・鍵・暗号化": 4
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 2374,
+				"(entry/runtime)": 227
+			}
+		},
+		{
+			"bundler": "esbuild",
+			"variant": "published",
+			"scenario": "fork-facade",
+			"js": {
+				"raw": 240725,
+				"gzip": 36222,
+				"brotli": 28762
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 187248,
+				"@noble/hashes": 19277,
+				"SDK: その他": 19028,
+				"SDK: 署名・鍵・暗号化": 14633,
+				"エントリーとバンドラーのコード": 535,
+				"SDK: 記述子（自動生成）": 4
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 220913,
+				"@noble/hashes": 19277,
+				"(entry/runtime)": 535
+			}
+		},
+		{
+			"bundler": "esbuild",
+			"variant": "published",
+			"scenario": "fork-facade-sign",
+			"js": {
+				"raw": 240662,
+				"gzip": 36506,
+				"brotli": 28644
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 187248,
+				"@noble/hashes": 19277,
+				"SDK: その他": 19032,
+				"SDK: 署名・鍵・暗号化": 14633,
+				"エントリーとバンドラーのコード": 468,
+				"SDK: 記述子（自動生成）": 4
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 220917,
+				"@noble/hashes": 19277,
+				"(entry/runtime)": 468
+			}
+		},
+		{
+			"bundler": "esbuild",
+			"variant": "published",
+			"scenario": "fork-models",
+			"js": {
+				"raw": 227888,
+				"gzip": 32016,
+				"brotli": 25183
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 187248,
+				"@noble/hashes": 18943,
+				"SDK: 署名・鍵・暗号化": 10951,
+				"SDK: その他": 9834,
+				"エントリーとバンドラーのコード": 908,
+				"SDK: 記述子（自動生成）": 4
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 208037,
+				"@noble/hashes": 18943,
+				"(entry/runtime)": 908
+			}
+		},
+		{
+			"bundler": "esbuild",
+			"variant": "published",
+			"scenario": "fork-tx",
+			"js": {
+				"raw": 233022,
+				"gzip": 33838,
+				"brotli": 26597
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 187248,
+				"@noble/hashes": 18943,
+				"SDK: その他": 15369,
+				"SDK: 署名・鍵・暗号化": 10951,
+				"エントリーとバンドラーのコード": 507,
+				"SDK: 記述子（自動生成）": 4
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 213572,
+				"@noble/hashes": 18943,
+				"(entry/runtime)": 507
+			}
+		},
+		{
+			"bundler": "esbuild",
+			"variant": "published",
+			"scenario": "fork-address-id",
+			"js": {
+				"raw": 209349,
+				"gzip": 29604,
+				"brotli": 23214
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 168277,
+				"@noble/hashes": 18937,
+				"SDK: 署名・鍵・暗号化": 10936,
+				"SDK: その他": 10770,
+				"エントリーとバンドラーのコード": 425,
+				"SDK: 記述子（自動生成）": 4
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 189987,
+				"@noble/hashes": 18937,
+				"(entry/runtime)": 425
+			}
+		},
+		{
+			"bundler": "esbuild",
+			"variant": "published",
+			"scenario": "fork-message",
+			"js": {
+				"raw": 212496,
+				"gzip": 30513,
+				"brotli": 24033
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 168277,
+				"@noble/hashes": 19271,
+				"SDK: 署名・鍵・暗号化": 14417,
+				"SDK: その他": 10075,
+				"エントリーとバンドラーのコード": 452,
+				"SDK: 記述子（自動生成）": 4
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 192773,
+				"@noble/hashes": 19271,
+				"(entry/runtime)": 452
+			}
+		},
+		{
+			"bundler": "esbuild",
 			"variant": "assume-pure",
 			"scenario": "baseline",
 			"js": {
@@ -4715,7 +5259,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 918393,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 918393,
 				"crypto-browserify・bn.js・ellipticなど": 554715,
 				"SDK: Symbolモデル（自動生成）": 188340,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 134318,
@@ -5740,6 +6284,181 @@
 		},
 		{
 			"bundler": "esbuild",
+			"variant": "assume-pure",
+			"scenario": "fork-symbol-all",
+			"js": {
+				"raw": 254048,
+				"gzip": 39204,
+				"brotli": 31255
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 187248,
+				"SDK: その他": 23493,
+				"@noble/hashes": 19285,
+				"SDK: 署名・鍵・暗号化": 15393,
+				"SDK: 記述子（自動生成）": 8201,
+				"エントリーとバンドラーのコード": 428
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 234335,
+				"@noble/hashes": 19285,
+				"(entry/runtime)": 428
+			}
+		},
+		{
+			"bundler": "esbuild",
+			"variant": "assume-pure",
+			"scenario": "fork-core",
+			"js": {
+				"raw": 2577,
+				"gzip": 1225,
+				"brotli": 1104
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: その他": 2350,
+				"エントリーとバンドラーのコード": 227
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 2350,
+				"(entry/runtime)": 227
+			}
+		},
+		{
+			"bundler": "esbuild",
+			"variant": "assume-pure",
+			"scenario": "fork-facade",
+			"js": {
+				"raw": 240699,
+				"gzip": 36221,
+				"brotli": 28724
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 187248,
+				"@noble/hashes": 19275,
+				"SDK: その他": 19016,
+				"SDK: 署名・鍵・暗号化": 14625,
+				"エントリーとバンドラーのコード": 535
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 220889,
+				"@noble/hashes": 19275,
+				"(entry/runtime)": 535
+			}
+		},
+		{
+			"bundler": "esbuild",
+			"variant": "assume-pure",
+			"scenario": "fork-facade-sign",
+			"js": {
+				"raw": 240636,
+				"gzip": 36503,
+				"brotli": 28726
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 187248,
+				"@noble/hashes": 19275,
+				"SDK: その他": 19020,
+				"SDK: 署名・鍵・暗号化": 14625,
+				"エントリーとバンドラーのコード": 468
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 220893,
+				"@noble/hashes": 19275,
+				"(entry/runtime)": 468
+			}
+		},
+		{
+			"bundler": "esbuild",
+			"variant": "assume-pure",
+			"scenario": "fork-models",
+			"js": {
+				"raw": 192868,
+				"gzip": 18084,
+				"brotli": 13920
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 187066,
+				"SDK: その他": 4903,
+				"エントリーとバンドラーのコード": 899
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 191969,
+				"(entry/runtime)": 899
+			}
+		},
+		{
+			"bundler": "esbuild",
+			"variant": "assume-pure",
+			"scenario": "fork-tx",
+			"js": {
+				"raw": 212082,
+				"gzip": 25621,
+				"brotli": 20314
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 187099,
+				"SDK: その他": 14977,
+				"@noble/hashes": 9500,
+				"エントリーとバンドラーのコード": 506
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 202076,
+				"@noble/hashes": 9500,
+				"(entry/runtime)": 506
+			}
+		},
+		{
+			"bundler": "esbuild",
+			"variant": "assume-pure",
+			"scenario": "fork-address-id",
+			"js": {
+				"raw": 188424,
+				"gzip": 21471,
+				"brotli": 16920
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 168131,
+				"SDK: その他": 10369,
+				"@noble/hashes": 9500,
+				"エントリーとバンドラーのコード": 424
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 178500,
+				"@noble/hashes": 9500,
+				"(entry/runtime)": 424
+			}
+		},
+		{
+			"bundler": "esbuild",
+			"variant": "assume-pure",
+			"scenario": "fork-message",
+			"js": {
+				"raw": 33929,
+				"gzip": 13228,
+				"brotli": 10905
+			},
+			"wasm": [],
+			"groups": {
+				"@noble/hashes": 17372,
+				"SDK: 署名・鍵・暗号化": 14081,
+				"SDK: その他": 2024,
+				"エントリーとバンドラーのコード": 452
+			},
+			"packages": {
+				"@noble/hashes": 17372,
+				"@nemnesia/symbol-sdk": 16105,
+				"(entry/runtime)": 452
+			}
+		},
+		{
+			"bundler": "esbuild",
 			"variant": "no-crypto",
 			"scenario": "pub-core",
 			"js": {
@@ -6318,7 +7037,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 716095,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 716095,
 				"crypto-browserify・bn.js・ellipticなど": 523986,
 				"SDK: Symbolモデル（自動生成）": 183249,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 125204,
@@ -6456,7 +7175,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 716073,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 716073,
 				"crypto-browserify・bn.js・ellipticなど": 524185,
 				"SDK: Symbolモデル（自動生成）": 182564,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 125242,
@@ -6587,7 +7306,7 @@
 			},
 			"wasm": [],
 			"groups": {
-				"bitcore-mnemonicとその依存": 716306,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 716306,
 				"crypto-browserify・bn.js・ellipticなど": 523756,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 125250,
 				"エントリーとバンドラーのコード": 28616,
@@ -6717,7 +7436,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 716073,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 716073,
 				"crypto-browserify・bn.js・ellipticなど": 524185,
 				"SDK: Symbolモデル（自動生成）": 182564,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 125241,
@@ -6853,7 +7572,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 716098,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 716098,
 				"crypto-browserify・bn.js・ellipticなど": 523960,
 				"SDK: Symbolモデル（自動生成）": 183243,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 125196,
@@ -6989,7 +7708,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 716115,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 716115,
 				"crypto-browserify・bn.js・ellipticなど": 524038,
 				"SDK: Symbolモデル（自動生成）": 167685,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 125259,
@@ -7125,7 +7844,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 716120,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 716120,
 				"crypto-browserify・bn.js・ellipticなど": 524041,
 				"SDK: Symbolモデル（自動生成）": 182610,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 125258,
@@ -7261,7 +7980,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 716098,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 716098,
 				"crypto-browserify・bn.js・ellipticなど": 523985,
 				"SDK: Symbolモデル（自動生成）": 168162,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 125198,
@@ -7397,7 +8116,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 716098,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 716098,
 				"crypto-browserify・bn.js・ellipticなど": 523960,
 				"SDK: Symbolモデル（自動生成）": 168180,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 125196,
@@ -7815,6 +8534,187 @@
 		},
 		{
 			"bundler": "rolldown",
+			"variant": "published",
+			"scenario": "fork-symbol-all",
+			"js": {
+				"raw": 252660,
+				"gzip": 38335,
+				"brotli": 30535
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 182255,
+				"SDK: その他": 22625,
+				"@noble/hashes": 19383,
+				"SDK: 署名・鍵・暗号化": 15193,
+				"SDK: 記述子（自動生成）": 6674,
+				"エントリーとバンドラーのコード": 6530
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 226747,
+				"@noble/hashes": 19383,
+				"(entry/runtime)": 6530
+			}
+		},
+		{
+			"bundler": "rolldown",
+			"variant": "published",
+			"scenario": "fork-core",
+			"js": {
+				"raw": 2402,
+				"gzip": 1136,
+				"brotli": 1020
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: その他": 2292,
+				"エントリーとバンドラーのコード": 110
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 2292,
+				"(entry/runtime)": 110
+			}
+		},
+		{
+			"bundler": "rolldown",
+			"variant": "published",
+			"scenario": "fork-facade",
+			"js": {
+				"raw": 239333,
+				"gzip": 35451,
+				"brotli": 28181
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 182239,
+				"@noble/hashes": 19383,
+				"SDK: その他": 18805,
+				"SDK: 署名・鍵・暗号化": 14437,
+				"エントリーとバンドラーのコード": 4469
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 215481,
+				"@noble/hashes": 19383,
+				"(entry/runtime)": 4469
+			}
+		},
+		{
+			"bundler": "rolldown",
+			"variant": "published",
+			"scenario": "fork-facade-sign",
+			"js": {
+				"raw": 239430,
+				"gzip": 35621,
+				"brotli": 28044
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 182306,
+				"@noble/hashes": 19343,
+				"SDK: その他": 18796,
+				"SDK: 署名・鍵・暗号化": 14580,
+				"エントリーとバンドラーのコード": 4405
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 215682,
+				"@noble/hashes": 19343,
+				"(entry/runtime)": 4405
+			}
+		},
+		{
+			"bundler": "rolldown",
+			"variant": "published",
+			"scenario": "fork-models",
+			"js": {
+				"raw": 198223,
+				"gzip": 25237,
+				"brotli": 19802
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 167239,
+				"@noble/hashes": 10967,
+				"SDK: 署名・鍵・暗号化": 10002,
+				"SDK: その他": 9449,
+				"エントリーとバンドラーのコード": 566
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 186690,
+				"@noble/hashes": 10967,
+				"(entry/runtime)": 566
+			}
+		},
+		{
+			"bundler": "rolldown",
+			"variant": "published",
+			"scenario": "fork-tx",
+			"js": {
+				"raw": 222808,
+				"gzip": 30089,
+				"brotli": 23592
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 182222,
+				"SDK: その他": 15011,
+				"@noble/hashes": 11085,
+				"SDK: 署名・鍵・暗号化": 10054,
+				"エントリーとバンドラーのコード": 4436
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 207287,
+				"@noble/hashes": 11085,
+				"(entry/runtime)": 4436
+			}
+		},
+		{
+			"bundler": "rolldown",
+			"variant": "published",
+			"scenario": "fork-address-id",
+			"js": {
+				"raw": 199250,
+				"gzip": 25787,
+				"brotli": 20173
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 167338,
+				"@noble/hashes": 11037,
+				"SDK: その他": 10405,
+				"SDK: 署名・鍵・暗号化": 10167,
+				"エントリーとバンドラーのコード": 303
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 187910,
+				"@noble/hashes": 11037,
+				"(entry/runtime)": 303
+			}
+		},
+		{
+			"bundler": "rolldown",
+			"variant": "published",
+			"scenario": "fork-message",
+			"js": {
+				"raw": 211103,
+				"gzip": 29521,
+				"brotli": 23459
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 167338,
+				"@noble/hashes": 19271,
+				"SDK: 署名・鍵・暗号化": 14366,
+				"SDK: その他": 9799,
+				"エントリーとバンドラーのコード": 329
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 191503,
+				"@noble/hashes": 19271,
+				"(entry/runtime)": 329
+			}
+		},
+		{
+			"bundler": "rolldown",
 			"variant": "assume-pure",
 			"scenario": "baseline",
 			"js": {
@@ -7847,7 +8747,7 @@
 				}
 			],
 			"groups": {
-				"bitcore-mnemonicとその依存": 716095,
+				"ニーモニック（bitcore-mnemonic、@scure/bip39）とその依存": 716095,
 				"crypto-browserify・bn.js・ellipticなど": 523986,
 				"SDK: Symbolモデル（自動生成）": 183249,
 				"RIPEMD-160、Buffer、streamなどの互換コード": 125204,
@@ -8868,6 +9768,181 @@
 				"generator-function": 47,
 				"is-typed-array": 46,
 				"es-object-atoms": 16
+			}
+		},
+		{
+			"bundler": "rolldown",
+			"variant": "assume-pure",
+			"scenario": "fork-symbol-all",
+			"js": {
+				"raw": 252660,
+				"gzip": 38335,
+				"brotli": 30535
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 182255,
+				"SDK: その他": 22625,
+				"@noble/hashes": 19383,
+				"SDK: 署名・鍵・暗号化": 15193,
+				"SDK: 記述子（自動生成）": 6674,
+				"エントリーとバンドラーのコード": 6530
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 226747,
+				"@noble/hashes": 19383,
+				"(entry/runtime)": 6530
+			}
+		},
+		{
+			"bundler": "rolldown",
+			"variant": "assume-pure",
+			"scenario": "fork-core",
+			"js": {
+				"raw": 2402,
+				"gzip": 1136,
+				"brotli": 1020
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: その他": 2292,
+				"エントリーとバンドラーのコード": 110
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 2292,
+				"(entry/runtime)": 110
+			}
+		},
+		{
+			"bundler": "rolldown",
+			"variant": "assume-pure",
+			"scenario": "fork-facade",
+			"js": {
+				"raw": 239333,
+				"gzip": 35451,
+				"brotli": 28181
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 182239,
+				"@noble/hashes": 19383,
+				"SDK: その他": 18805,
+				"SDK: 署名・鍵・暗号化": 14437,
+				"エントリーとバンドラーのコード": 4469
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 215481,
+				"@noble/hashes": 19383,
+				"(entry/runtime)": 4469
+			}
+		},
+		{
+			"bundler": "rolldown",
+			"variant": "assume-pure",
+			"scenario": "fork-facade-sign",
+			"js": {
+				"raw": 239430,
+				"gzip": 35621,
+				"brotli": 28044
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 182306,
+				"@noble/hashes": 19343,
+				"SDK: その他": 18796,
+				"SDK: 署名・鍵・暗号化": 14580,
+				"エントリーとバンドラーのコード": 4405
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 215682,
+				"@noble/hashes": 19343,
+				"(entry/runtime)": 4405
+			}
+		},
+		{
+			"bundler": "rolldown",
+			"variant": "assume-pure",
+			"scenario": "fork-models",
+			"js": {
+				"raw": 172499,
+				"gzip": 14861,
+				"brotli": 11604
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 167150,
+				"SDK: その他": 4782,
+				"エントリーとバンドラーのコード": 567
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 171932,
+				"(entry/runtime)": 567
+			}
+		},
+		{
+			"bundler": "rolldown",
+			"variant": "assume-pure",
+			"scenario": "fork-tx",
+			"js": {
+				"raw": 210809,
+				"gzip": 25200,
+				"brotli": 19952
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 182150,
+				"SDK: その他": 14754,
+				"@noble/hashes": 9471,
+				"エントリーとバンドラーのコード": 4434
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 196904,
+				"@noble/hashes": 9471,
+				"(entry/runtime)": 4434
+			}
+		},
+		{
+			"bundler": "rolldown",
+			"variant": "assume-pure",
+			"scenario": "fork-address-id",
+			"js": {
+				"raw": 187085,
+				"gzip": 20899,
+				"brotli": 16531
+			},
+			"wasm": [],
+			"groups": {
+				"SDK: Symbolモデル（自動生成）": 167187,
+				"SDK: その他": 10139,
+				"@noble/hashes": 9456,
+				"エントリーとバンドラーのコード": 303
+			},
+			"packages": {
+				"@nemnesia/symbol-sdk": 177326,
+				"@noble/hashes": 9456,
+				"(entry/runtime)": 303
+			}
+		},
+		{
+			"bundler": "rolldown",
+			"variant": "assume-pure",
+			"scenario": "fork-message",
+			"js": {
+				"raw": 33496,
+				"gzip": 12694,
+				"brotli": 10613
+			},
+			"wasm": [],
+			"groups": {
+				"@noble/hashes": 17072,
+				"SDK: 署名・鍵・暗号化": 14149,
+				"SDK: その他": 1946,
+				"エントリーとバンドラーのコード": 329
+			},
+			"packages": {
+				"@noble/hashes": 17072,
+				"@nemnesia/symbol-sdk": 16095,
+				"(entry/runtime)": 329
 			}
 		},
 		{

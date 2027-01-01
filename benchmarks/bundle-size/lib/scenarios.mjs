@@ -1,5 +1,6 @@
 // 計測シナリオの定義。
 // kind: public = package.jsonのexportsで公開された経路 / internal = 公開されていない内部ファイルを直接読む経路
+//       fork = 派生版 @nemnesia/symbol-sdk の公開経路。対応するpub-と同じ処理を行う
 // 内部経路は「必要なモジュールを抽出できた場合」の見積もり用で、利用者が使える構成ではない。
 export const scenarios = [
 	{ id: 'baseline', kind: 'none', label: 'SDK未使用' },
@@ -16,7 +17,15 @@ export const scenarios = [
 	{ id: 'int-tx', kind: 'internal', label: 'TransactionFactory' },
 	{ id: 'int-tx-hash', kind: 'internal', label: 'TransactionFactory、merkle、SHA3-256' },
 	{ id: 'int-tx-hash-verify', kind: 'internal', label: '上記と署名検証（Verifier）' },
-	{ id: 'int-address-id', kind: 'internal', label: 'アドレスとID生成' }
+	{ id: 'int-address-id', kind: 'internal', label: 'アドレスとID生成' },
+	{ id: 'fork-symbol-all', kind: 'fork', label: '派生版: ./symbol の全exportを保持' },
+	{ id: 'fork-core', kind: 'fork', label: '派生版: PublicKey と utils のみ' },
+	{ id: 'fork-facade', kind: 'fork', label: '派生版: SymbolFacade（作成・ハッシュ・署名対象の抽出）' },
+	{ id: 'fork-facade-sign', kind: 'fork', label: '派生版: SymbolFacade（上記と秘密鍵での署名）' },
+	{ id: 'fork-models', kind: 'fork', label: '派生版: models のみ' },
+	{ id: 'fork-tx', kind: 'fork', label: '派生版: SymbolTransactionFactory' },
+	{ id: 'fork-address-id', kind: 'fork', label: '派生版: アドレスとID生成' },
+	{ id: 'fork-message', kind: 'fork', label: '派生版: KeyPair と MessageEncoder（Web Crypto）' }
 ];
 
 // variant:

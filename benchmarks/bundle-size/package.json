@@ -2,7 +2,7 @@
   "name": "symbol-sdk-research-bundle-size",
   "private": true,
   "type": "module",
-  "description": "公式symbol-sdkのバンドルサイズ計測（調査用）",
+  "description": "公式symbol-sdkと派生版のバンドルサイズ計測（調査用）",
   "scripts": {
     "build": "node build.mjs",
     "verify": "node verify.mjs",
@@ -11,6 +11,7 @@
   },
   "dependencies": {
     "@jridgewell/trace-mapping": "0.3.31",
+    "@nemnesia/symbol-sdk": "3.3.2-pure.2",
     "assert": "2.1.0",
     "buffer": "6.0.3",
     "crypto-browserify": "3.12.1",

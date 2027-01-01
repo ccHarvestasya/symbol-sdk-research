@@ -10,6 +10,70 @@
 			]
 		},
 		{
+			"id": "esbuild/assume-pure/fork-address-id",
+			"scenario": "fork-address-id",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/assume-pure/fork-core",
+			"scenario": "fork-core",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/assume-pure/fork-facade",
+			"scenario": "fork-facade",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/assume-pure/fork-facade-sign",
+			"scenario": "fork-facade-sign",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/assume-pure/fork-message",
+			"scenario": "fork-message",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/assume-pure/fork-models",
+			"scenario": "fork-models",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/assume-pure/fork-symbol-all",
+			"scenario": "fork-symbol-all",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/assume-pure/fork-tx",
+			"scenario": "fork-tx",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
 			"id": "esbuild/assume-pure/int-address-id",
 			"scenario": "int-address-id",
 			"status": "ok",
@@ -218,6 +282,70 @@
 			]
 		},
 		{
+			"id": "esbuild/published/fork-address-id",
+			"scenario": "fork-address-id",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/published/fork-core",
+			"scenario": "fork-core",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/published/fork-facade",
+			"scenario": "fork-facade",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/published/fork-facade-sign",
+			"scenario": "fork-facade-sign",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/published/fork-message",
+			"scenario": "fork-message",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/published/fork-models",
+			"scenario": "fork-models",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/published/fork-symbol-all",
+			"scenario": "fork-symbol-all",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/published/fork-tx",
+			"scenario": "fork-tx",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
 			"id": "esbuild/published/int-address-id",
 			"scenario": "int-address-id",
 			"status": "ok",
@@ -341,6 +469,70 @@
 		{
 			"id": "rolldown/assume-pure/baseline",
 			"scenario": "baseline",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/fork-address-id",
+			"scenario": "fork-address-id",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/fork-core",
+			"scenario": "fork-core",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/fork-facade",
+			"scenario": "fork-facade",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/fork-facade-sign",
+			"scenario": "fork-facade-sign",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/fork-message",
+			"scenario": "fork-message",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/fork-models",
+			"scenario": "fork-models",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/fork-symbol-all",
+			"scenario": "fork-symbol-all",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/fork-tx",
+			"scenario": "fork-tx",
 			"status": "ok",
 			"loaded": [
 				"bundle.js"
@@ -555,6 +747,70 @@
 			]
 		},
 		{
+			"id": "rolldown/published/fork-address-id",
+			"scenario": "fork-address-id",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/published/fork-core",
+			"scenario": "fork-core",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/published/fork-facade",
+			"scenario": "fork-facade",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/published/fork-facade-sign",
+			"scenario": "fork-facade-sign",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/published/fork-message",
+			"scenario": "fork-message",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/published/fork-models",
+			"scenario": "fork-models",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/published/fork-symbol-all",
+			"scenario": "fork-symbol-all",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/published/fork-tx",
+			"scenario": "fork-tx",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
 			"id": "rolldown/published/int-address-id",
 			"scenario": "int-address-id",
 			"status": "ok",
@@ -678,6 +934,70 @@
 		{
 			"id": "webpack/assume-pure/baseline",
 			"scenario": "baseline",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/fork-address-id",
+			"scenario": "fork-address-id",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/fork-core",
+			"scenario": "fork-core",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/fork-facade",
+			"scenario": "fork-facade",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/fork-facade-sign",
+			"scenario": "fork-facade-sign",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/fork-message",
+			"scenario": "fork-message",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/fork-models",
+			"scenario": "fork-models",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/fork-symbol-all",
+			"scenario": "fork-symbol-all",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/fork-tx",
+			"scenario": "fork-tx",
 			"status": "ok",
 			"loaded": [
 				"bundle.js"
@@ -886,6 +1206,70 @@
 		{
 			"id": "webpack/published/baseline",
 			"scenario": "baseline",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/published/fork-address-id",
+			"scenario": "fork-address-id",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/published/fork-core",
+			"scenario": "fork-core",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/published/fork-facade",
+			"scenario": "fork-facade",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/published/fork-facade-sign",
+			"scenario": "fork-facade-sign",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/published/fork-message",
+			"scenario": "fork-message",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/published/fork-models",
+			"scenario": "fork-models",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/published/fork-symbol-all",
+			"scenario": "fork-symbol-all",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/published/fork-tx",
+			"scenario": "fork-tx",
 			"status": "ok",
 			"loaded": [
 				"bundle.js"

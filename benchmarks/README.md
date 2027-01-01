@@ -4,5 +4,5 @@
 
 | 対象 | 状態 |
 | --- | --- |
-| [バンドルサイズ](bundle-size/README.md)（STEP 1） | 完了 |
+| [バンドルサイズ](bundle-size/README.md)（STEP 1、派生版はSTEP 2） | 完了 |
 | 読み込み時間、初期化時間、メモリなど（STEP 3） | 未着手。[計測仕様](../docs/benchmark-spec.md) を確定してから追加する |

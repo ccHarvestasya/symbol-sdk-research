@@ -14,7 +14,7 @@ PCとスマートフォンで外部署名器を利用できる環境が整い、
 
 ## 現在の状態
 
-STEP 4（軽量化方式の比較）の暫定比較を終え、STEP 5（試作と互換性検証）を進めている段階です。結果は [軽量化方式の比較](docs/approach-comparison.md) にあります。採用する方式は決まっていません。これまでの結果は [STEP 1 調査報告書](docs/step1-report.md)、[STEP 2 機能分類](docs/feature-classification.md)、[STEP 3 計測結果](docs/benchmark-results.md) にあります。
+STEP 5（試作と互換性検証）と、その結果を加えたSTEP 4の最終比較を終え、承認された段階です。結果は [軽量化方式の比較](docs/approach-comparison.md) にあります。採用する方式は決まっていません。これまでの結果は [STEP 1 調査報告書](docs/step1-report.md)、[STEP 2 機能分類](docs/feature-classification.md)、[STEP 3 計測結果](docs/benchmark-results.md) にあります。
 
 | STEP | 内容 | 成果物 | 状態 |
 | --- | --- | --- | --- |
@@ -22,8 +22,8 @@ STEP 4（軽量化方式の比較）の暫定比較を終え、STEP 5（試作�
 | 1 | 公式SDKの構造調査 | [step1-report.md](docs/step1-report.md)、[バンドルサイズの計測](benchmarks/bundle-size/README.md) | 完了（承認済み） |
 | 2 | 機能分類 | [feature-classification.md](docs/feature-classification.md)、[SDK間の相互運用の確認](tests/sdk-interop/README.md) | 完了（承認済み） |
 | 3 | 性能調査 | [benchmark-spec.md](docs/benchmark-spec.md)、[benchmark-results.md](docs/benchmark-results.md)、[実行時性能の計測](benchmarks/runtime/README.md) | 完了（承認済み） |
-| 4 | 軽量化方式の比較 | [approach-comparison.md](docs/approach-comparison.md) | 暫定比較が完了（承認済み） |
-| 5 | 試作と互換性検証 | [prototypes/](prototypes/README.md)、[tests/](tests/README.md) | 調査中 |
+| 4 | 軽量化方式の比較 | [approach-comparison.md](docs/approach-comparison.md) | 最終比較が完了（承認済み） |
+| 5 | 試作と互換性検証 | [prototypes/](prototypes/README.md)、[tests/](tests/README.md) | 完了（承認済み） |
 
 ## ディレクトリ構成
 

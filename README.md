@@ -14,14 +14,14 @@ PCとスマートフォンで外部署名器を利用できる環境が整い、
 
 ## 現在の状態
 
-STEP 2（機能分類）を終え、承認を待っている段階です。結果は [STEP 2 機能分類](docs/feature-classification.md) にあります。STEP 3以降は始めていません。
+STEP 3（性能調査）を終え、承認を待っている段階です。結果は [STEP 3 計測結果](docs/benchmark-results.md) にあります。STEP 4以降は始めていません。これまでの結果は [STEP 1 調査報告書](docs/step1-report.md) と [STEP 2 機能分類](docs/feature-classification.md) にあります。
 
 | STEP | 内容 | 成果物 | 状態 |
 | --- | --- | --- | --- |
 | - | 調査計画 | [research-plan.md](docs/research-plan.md) | 作成済み |
 | 1 | 公式SDKの構造調査 | [step1-report.md](docs/step1-report.md)、[バンドルサイズの計測](benchmarks/bundle-size/README.md) | 完了（承認済み） |
-| 2 | 機能分類 | [feature-classification.md](docs/feature-classification.md)、[SDK間の相互運用の確認](tests/sdk-interop/README.md) | 完了（承認待ち） |
-| 3 | 性能調査 | [benchmark-spec.md](docs/benchmark-spec.md)、[benchmark-results.md](docs/benchmark-results.md) | 未着手 |
+| 2 | 機能分類 | [feature-classification.md](docs/feature-classification.md)、[SDK間の相互運用の確認](tests/sdk-interop/README.md) | 完了（承認済み） |
+| 3 | 性能調査 | [benchmark-spec.md](docs/benchmark-spec.md)、[benchmark-results.md](docs/benchmark-results.md)、[実行時性能の計測](benchmarks/runtime/README.md) | 完了（承認待ち） |
 | 4 | 軽量化方式の比較 | [approach-comparison.md](docs/approach-comparison.md) | 未着手 |
 | 5 | 試作と互換性検証 | [prototypes/](prototypes/README.md)、[tests/](tests/README.md) | 未着手 |
 

@@ -1,6 +1,6 @@
 // 実行時性能の計測。使い方は README.md を参照
 // node run.mjs --env=E1 --part=N1 --session=1 [--blocks=15] [--pilot]
-import { createRandom, bundleSizeRoot, loadTargets, opsTargets, requireDependency, rolldownTargets, root, shuffle, verifyTargets } from './lib/common.mjs';
+import { b2LoadTargets, b2Root, b2VerifyTargets, createRandom, bundleSizeRoot, loadTargets, opsTargets, requireDependency, rolldownTargets, root, shuffle, verifyTargets } from './lib/common.mjs';
 import { expectedFor, loadCases, serializeInput } from './lib/data.mjs';
 import { spawn } from 'node:child_process';
 import crypto from 'node:crypto';
@@ -22,6 +22,8 @@ const { values: options } = parseArgs({
 });
 const { env, part, session } = options;
 const isAuto = 'E1' !== env;
+const isB2 = part?.startsWith('b2-'); // STEP 5の試作を含む計測
+const basePart = part?.replace(/^b2-/, '');
 const [mode, condition] = {
 	N1: ['load', 'N1'],
 	N2: ['load', 'N2'],
@@ -33,22 +35,25 @@ const [mode, condition] = {
 	verify: ['verify', 'N1'],
 	'verify-cpu4': ['verify', 'N2'],
 	judge: ['judge', 'N1']
-}[part] ?? [];
+}[basePart] ?? [];
 if (!mode || (isAuto && ('N1' !== condition || 'memory' === mode)))
 	throw new Error(`計測仕様にない組み合わせ: ${env} ${part}`);
 
-const targets = {
+const targets = (isB2 ? { load: b2LoadTargets, memory: b2LoadTargets, verify: b2VerifyTargets, judge: b2VerifyTargets } : {
 	load: 'N1' === condition && !isAuto ? [...loadTargets, ...rolldownTargets] : loadTargets,
 	memory: loadTargets,
 	ops: opsTargets,
 	verify: verifyTargets,
 	judge: verifyTargets
-}[mode];
-// 2回に分けるため、計測仕様の反復回数の半分ずつ
-const blocks = Number(options.blocks ?? { N3: 5, memory: 5, judge: 1 }[part] ?? 15);
-const judgeCases = 'judge' === mode ? loadCases(process.env.SYMBOL_REPO) : undefined;
+})[mode];
+if (!targets)
+	throw new Error(`計測仕様にない組み合わせ: ${env} ${part}`);
 
-const rawDirectory = options.pilot ? path.join(root, 'dist/pilot') : path.join(root, 'results/raw');
+// 2回に分けるため、計測仕様の反復回数の半分ずつ
+const blocks = Number(options.blocks ?? { N3: 5, memory: 5, judge: 1 }[basePart] ?? 15);
+const judgeCases = 'judge' === mode ? await loadCases(process.env.SYMBOL_REPO, { hasMixedOrder: isB2 }) : undefined;
+
+const rawDirectory = options.pilot ? path.join(root, 'dist/pilot') : path.join(root, isB2 ? 'results/b2/raw' : 'results/raw');
 fs.mkdirSync(rawDirectory, { recursive: true });
 const rawPath = path.join(rawDirectory, `${env}-${part}-${session}.jsonl`);
 const records = fs.existsSync(rawPath) ? fs.readFileSync(rawPath, 'utf8').trim().split('\n').filter(Boolean).map(line => JSON.parse(line)) : [];
@@ -60,11 +65,11 @@ const random = createRandom(seed);
 const jobs = Array.from({ length: blocks }, (_, block) => shuffle(targets, random).map((target, order) => {
 	const key = `${block}/${target.id}`;
 	const nonce = crypto.randomUUID().slice(0, 8);
-	return { key, block, order, target: target.id, path: target.path, mode, nonce, url: `/b/${nonce}/${target.path}/` };
+	return { key, block, order, target: target.id, path: target.path, scenario: target.scenario, mode, nonce, url: `/b/${nonce}/${target.path}/` };
 })).flat().filter(({ key }) => !completed.has(key));
 
 const finish = (job, result) => {
-	const scenario = path.basename(job.path);
+	const scenario = job.scenario ?? path.basename(job.path);
 	const { output, ...rest } = result;
 	let status = 'ok';
 	if (result.error)
@@ -87,10 +92,11 @@ const loadAsset = (directory, relative) => {
 		assets.set(name, zlib.gzipSync(fs.readFileSync(name), { level: 9 }));
 	return assets.get(name);
 };
-const distFor = () => ('load' === mode || 'memory' === mode ? path.join(bundleSizeRoot, 'dist') : path.join(root, 'dist'));
+const usesBundleSize = 'load' === mode || 'memory' === mode;
+const distFor = name => path.join(name.startsWith('pure/') ? b2Root : usesBundleSize ? bundleSizeRoot : root, 'dist');
 for (const target of targets) {
-	const directory = path.join(distFor(), target.path);
-	fs.readdirSync(directory).filter(name => contentTypes[path.extname(name)]).forEach(name => loadAsset(distFor(), path.join(target.path, name)));
+	const directory = path.join(distFor(target.path), target.path);
+	fs.readdirSync(directory).filter(name => contentTypes[path.extname(name)]).forEach(name => loadAsset(distFor(target.path), path.join(target.path, name)));
 }
 const queue = [...jobs];
 let current;
@@ -104,7 +110,8 @@ const server = http.createServer(async (request, response) => {
 	const noStore = { 'Cache-Control': 'no-store' };
 	if (pathname.startsWith('/b/')) {
 		const [, , , ...rest] = pathname.split('/');
-		const body = loadAsset(distFor(), path.normalize(rest.join('/')));
+		const name = path.normalize(rest.join('/'));
+		const body = loadAsset(distFor(name), name);
 		if (body && !rest.includes('..'))
 			send(contentTypes[path.extname(pathname)], body, { 'content-encoding': 'gzip' });
 		else

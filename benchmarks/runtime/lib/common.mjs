@@ -26,6 +26,14 @@ export const verifyTargets = [
 	{ id: 'S1', path: 'verify-official' }, { id: 'S2', path: 'verify-fork' }, { id: 'S3', path: 'verify-webcrypto' }
 ];
 
+// STEP 5の試作（prototypes/b2）。既存の対象と同じ回に計測して比べる
+export const b2Root = path.join(root, '../../prototypes/b2');
+export const b2LoadTargets = [
+	...loadTargets.filter(({ id }) => ['P0', 'P2-A', 'P2-D', 'P2-E'].includes(id)),
+	{ id: 'B2-core', path: 'pure/core', scenario: 'pub-facade' }, { id: 'B2-full', path: 'pure/full', scenario: 'pub-facade' }
+];
+export const b2VerifyTargets = [...verifyTargets, { id: 'S4', path: 'pure/full' }];
+
 // 再現できる乱数（mulberry32）
 export const createRandom = seed => () => {
 	seed = (seed + 0x6D2B79F5) | 0;

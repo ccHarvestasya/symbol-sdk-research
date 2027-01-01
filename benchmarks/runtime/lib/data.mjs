@@ -1,6 +1,7 @@
 // 計測の入力と期待値。期待値は、Node.jsで実行した公式SDKの結果から作る
-import { bundleSizeRoot } from './common.mjs';
+import { b2Root, bundleSizeRoot } from './common.mjs';
 import { expected as loadExpected, input } from '../../bundle-size/lib/input.mjs';
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import { createRequire } from 'node:module';
 import path from 'node:path';
@@ -49,7 +50,24 @@ const flip = (hex, bit) => {
 	bytes[bit >> 3] ^= 1 << (bit & 7);
 	return toHex(bytes);
 };
-export const loadCases = symbolRepo => {
+// 主要な部分群に属さない公開鍵（通常の点に、位数の小さい点を足したもの）。STEP 5で追加
+const createMixedOrderCases = async () => {
+	const importCurves = name => import(pathToFileURL(createRequire(path.join(b2Root, 'package.json')).resolve(name)));
+	const { ed25519 } = await importCurves('@noble/curves/ed25519.js');
+	const { Point } = ed25519;
+	const scalar = 12345678901234567890n;
+	const torsion = Point.fromHex('26e8958fc2b227b045c3f489f2ef98f0d5dfac05d3c63339b13802886d53fc05');
+	const r = Point.BASE.multiply(987654321n).toBytes();
+	return [[8, torsion], [4, torsion.multiply(2n)], [2, torsion.multiply(4n)]].flatMap(([order, point]) => {
+		const publicKey = Point.BASE.multiply(scalar).add(point).toBytes();
+		return Array.from({ length: 64 }, (_, i) => {
+			const digest = crypto.createHash('sha512').update(r).update(publicKey).update(Uint8Array.of(i)).digest();
+			const s = (987654321n + (readLittleEndian(digest) % ORDER) * scalar) % ORDER;
+			return { group: `主要な部分群に属さない公開鍵（位数${order}の点を加算）`, publicKey: toHex(publicKey), message: toHex([i]), signature: toHex(r) + toHex(littleEndian(s)) };
+		});
+	});
+};
+export const loadCases = async (symbolRepo, { hasMixedOrder = false } = {}) => {
 	const vectors = JSON.parse(fs.readFileSync(path.join(symbolRepo, 'tests/vectors/symbol/crypto/2.test-sign.json'))).slice(0, 500);
 	const cases = vectors.map(vector => ({ group: '公式ベクター', publicKey: vector.publicKey, message: vector.data, signature: vector.signature }));
 	vectors.slice(0, 100).forEach((vector, i) => {
@@ -79,6 +97,9 @@ export const loadCases = symbolRepo => {
 			});
 		}
 	}
+	if (hasMixedOrder)
+		cases.push(...await createMixedOrderCases());
+
 	const expected = cases.map(({ publicKey, message: data, signature }) => {
 		try {
 			return new Verifier(new PublicKey(publicKey)).verify(toBytes(data), new Signature(signature));

@@ -104,7 +104,7 @@
 		verify: async (job, { verification }) => {
 			await import(`${job.url}bundle.js`);
 			const [publicKey, message, signature] = ['publicKey', 'message', 'signature'].map(name => toBytes(verification[name]));
-			const isAsync = 'S3' === job.target;
+			const isAsync = ['S3', 'S4'].includes(job.target);
 			const verifyOnce = () => globalThis.__verify(publicKey, message, signature);
 			const verifyMany = isAsync
 				? async () => {

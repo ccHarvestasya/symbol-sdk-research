@@ -14,12 +14,12 @@ PCとスマートフォンで外部署名器を利用できる環境が整い、
 
 ## 現在の状態
 
-調査計画を作成し、承認を待っている段階です。公式SDKの調査、性能測定、試作は始めていません。
+STEP 1（公式SDKの構造調査）を終え、承認を待っている段階です。結果は [STEP 1 調査報告書](docs/step1-report.md) にあります。STEP 2以降は始めていません。
 
 | STEP | 内容 | 成果物 | 状態 |
 | --- | --- | --- | --- |
-| - | 調査計画 | [research-plan.md](docs/research-plan.md) | 承認待ち |
-| 1 | 公式SDKの構造調査 | [sdk-structure.md](docs/sdk-structure.md)、[dependency-analysis.md](docs/dependency-analysis.md) | 未着手 |
+| - | 調査計画 | [research-plan.md](docs/research-plan.md) | 作成済み |
+| 1 | 公式SDKの構造調査 | [step1-report.md](docs/step1-report.md)、[バンドルサイズの計測](benchmarks/bundle-size/README.md) | 完了（承認待ち） |
 | 2 | 機能分類 | [feature-classification.md](docs/feature-classification.md) | 未着手 |
 | 3 | 性能調査 | [benchmark-spec.md](docs/benchmark-spec.md)、[benchmark-results.md](docs/benchmark-results.md) | 未着手 |
 | 4 | 軽量化方式の比較 | [approach-comparison.md](docs/approach-comparison.md) | 未着手 |

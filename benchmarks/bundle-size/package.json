@@ -1,0 +1,28 @@
+{
+  "name": "symbol-sdk-research-bundle-size",
+  "private": true,
+  "type": "module",
+  "description": "公式symbol-sdkのバンドルサイズ計測（調査用）",
+  "scripts": {
+    "build": "node build.mjs",
+    "verify": "node verify.mjs",
+    "report": "node report.mjs",
+    "all": "node build.mjs && node verify.mjs && node report.mjs"
+  },
+  "dependencies": {
+    "@jridgewell/trace-mapping": "0.3.31",
+    "assert": "2.1.0",
+    "buffer": "6.0.3",
+    "crypto-browserify": "3.12.1",
+    "esbuild": "0.28.2",
+    "path-browserify": "1.0.1",
+    "playwright-core": "1.66.1",
+    "process": "0.11.10",
+    "rolldown": "1.6.0",
+    "stream-browserify": "3.0.0",
+    "symbol-crypto-wasm-web": "0.1.1",
+    "symbol-sdk": "3.3.3",
+    "url": "0.11.4",
+    "webpack": "5.114.5"
+  }
+}

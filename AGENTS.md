@@ -18,8 +18,7 @@
 
 | 種別 | 出力先 |
 | --- | --- |
-| 公式SDKの版、構造、公開API、ビルド、ライセンス | `docs/sdk-structure.md` |
-| 内部モジュールと外部パッケージの依存関係 | `docs/dependency-analysis.md` |
+| 公式SDKの版、構造、依存関係、バンドルサイズ、ライセンス | `docs/step1-report.md` |
 | 機能の分類、外部署名器との責任境界 | `docs/feature-classification.md` |
 | 計測結果と考察 | `docs/benchmark-results.md` |
 | 軽量化方式の比較と評価 | `docs/approach-comparison.md` |
@@ -58,7 +57,8 @@
 | 変更範囲 | 検証手順 |
 | --- | --- |
 | 文書、エージェント指示のみ | 相対リンクの参照先、文書間の状態の一致、空白エラー（`git diff --check`、未追跡ファイルは内容を直接確認）を確認する |
-| `benchmarks/`、`prototypes/`、`tests/` | 未定義。コードを追加するときにコマンドを決め、ここに記載する |
+| `benchmarks/bundle-size/` | 同ディレクトリで `node build.mjs`、`CHROMIUM_PATH=<Chromiumの場所> node verify.mjs`、`node report.mjs` を実行する |
+| `prototypes/`、`tests/`、その他の `benchmarks/` | 未定義。コードを追加するときにコマンドを決め、ここに記載する |
 
 実行していない検証を成功と報告しない。未実行の検証は理由とともに報告する。
 

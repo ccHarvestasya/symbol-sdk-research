@@ -1,0 +1,1016 @@
+{
+	"browserVersion": "156.0.8078.4",
+	"results": [
+		{
+			"id": "esbuild/assume-pure/baseline",
+			"scenario": "baseline",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/assume-pure/int-address-id",
+			"scenario": "int-address-id",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/assume-pure/int-models",
+			"scenario": "int-models",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/assume-pure/int-tx",
+			"scenario": "int-tx",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/assume-pure/int-tx-hash",
+			"scenario": "int-tx-hash",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/assume-pure/int-tx-hash-verify",
+			"scenario": "int-tx-hash-verify",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "esbuild/assume-pure/pub-address-id",
+			"scenario": "pub-address-id",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/assume-pure/pub-all",
+			"scenario": "pub-all",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "esbuild/assume-pure/pub-core",
+			"scenario": "pub-core",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/assume-pure/pub-facade",
+			"scenario": "pub-facade",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "esbuild/assume-pure/pub-facade-sign",
+			"scenario": "pub-facade-sign",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "esbuild/assume-pure/pub-message",
+			"scenario": "pub-message",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "esbuild/assume-pure/pub-models",
+			"scenario": "pub-models",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/assume-pure/pub-symbol-all",
+			"scenario": "pub-symbol-all",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "esbuild/assume-pure/pub-tx",
+			"scenario": "pub-tx",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/no-crypto/int-address-id",
+			"scenario": "int-address-id",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/no-crypto/int-models",
+			"scenario": "int-models",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/no-crypto/int-tx",
+			"scenario": "int-tx",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/no-crypto/int-tx-hash",
+			"scenario": "int-tx-hash",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/no-crypto/int-tx-hash-verify",
+			"scenario": "int-tx-hash-verify",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "esbuild/no-crypto/pub-address-id",
+			"scenario": "pub-address-id",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/no-crypto/pub-core",
+			"scenario": "pub-core",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/no-crypto/pub-facade",
+			"scenario": "pub-facade",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "esbuild/no-crypto/pub-models",
+			"scenario": "pub-models",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/no-crypto/pub-tx",
+			"scenario": "pub-tx",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/published/baseline",
+			"scenario": "baseline",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/published/int-address-id",
+			"scenario": "int-address-id",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/published/int-models",
+			"scenario": "int-models",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/published/int-tx",
+			"scenario": "int-tx",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/published/int-tx-hash",
+			"scenario": "int-tx-hash",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/published/int-tx-hash-verify",
+			"scenario": "int-tx-hash-verify",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "esbuild/published/pub-address-id",
+			"scenario": "pub-address-id",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "esbuild/published/pub-all",
+			"scenario": "pub-all",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "esbuild/published/pub-core",
+			"scenario": "pub-core",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/published/pub-facade",
+			"scenario": "pub-facade",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "esbuild/published/pub-facade-sign",
+			"scenario": "pub-facade-sign",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "esbuild/published/pub-message",
+			"scenario": "pub-message",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "esbuild/published/pub-models",
+			"scenario": "pub-models",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "esbuild/published/pub-symbol-all",
+			"scenario": "pub-symbol-all",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "esbuild/published/pub-tx",
+			"scenario": "pub-tx",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/baseline",
+			"scenario": "baseline",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/int-address-id",
+			"scenario": "int-address-id",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/int-models",
+			"scenario": "int-models",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/int-tx",
+			"scenario": "int-tx",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/int-tx-hash",
+			"scenario": "int-tx-hash",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/int-tx-hash-verify",
+			"scenario": "int-tx-hash-verify",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/pub-address-id",
+			"scenario": "pub-address-id",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/pub-all",
+			"scenario": "pub-all",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/pub-core",
+			"scenario": "pub-core",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/pub-facade",
+			"scenario": "pub-facade",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/pub-facade-sign",
+			"scenario": "pub-facade-sign",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/pub-message",
+			"scenario": "pub-message",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/pub-models",
+			"scenario": "pub-models",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/pub-symbol-all",
+			"scenario": "pub-symbol-all",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/pub-tx",
+			"scenario": "pub-tx",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/no-crypto/int-address-id",
+			"scenario": "int-address-id",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/no-crypto/int-models",
+			"scenario": "int-models",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/no-crypto/int-tx",
+			"scenario": "int-tx",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/no-crypto/int-tx-hash",
+			"scenario": "int-tx-hash",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/no-crypto/int-tx-hash-verify",
+			"scenario": "int-tx-hash-verify",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "rolldown/no-crypto/pub-address-id",
+			"scenario": "pub-address-id",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/no-crypto/pub-core",
+			"scenario": "pub-core",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/no-crypto/pub-facade",
+			"scenario": "pub-facade",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "rolldown/no-crypto/pub-models",
+			"scenario": "pub-models",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/no-crypto/pub-tx",
+			"scenario": "pub-tx",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/published/baseline",
+			"scenario": "baseline",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/published/int-address-id",
+			"scenario": "int-address-id",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/published/int-models",
+			"scenario": "int-models",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/published/int-tx",
+			"scenario": "int-tx",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/published/int-tx-hash",
+			"scenario": "int-tx-hash",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/published/int-tx-hash-verify",
+			"scenario": "int-tx-hash-verify",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "rolldown/published/pub-address-id",
+			"scenario": "pub-address-id",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "rolldown/published/pub-all",
+			"scenario": "pub-all",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "rolldown/published/pub-core",
+			"scenario": "pub-core",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/published/pub-facade",
+			"scenario": "pub-facade",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "rolldown/published/pub-facade-sign",
+			"scenario": "pub-facade-sign",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "rolldown/published/pub-message",
+			"scenario": "pub-message",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "rolldown/published/pub-models",
+			"scenario": "pub-models",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "rolldown/published/pub-symbol-all",
+			"scenario": "pub-symbol-all",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "rolldown/published/pub-tx",
+			"scenario": "pub-tx",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/baseline",
+			"scenario": "baseline",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/int-address-id",
+			"scenario": "int-address-id",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/int-models",
+			"scenario": "int-models",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/int-tx",
+			"scenario": "int-tx",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/int-tx-hash",
+			"scenario": "int-tx-hash",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/int-tx-hash-verify",
+			"scenario": "int-tx-hash-verify",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"7cc1e5ccf860f730a5cf.module.wasm"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/pub-address-id",
+			"scenario": "pub-address-id",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/pub-all",
+			"scenario": "pub-all",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"7cc1e5ccf860f730a5cf.module.wasm"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/pub-core",
+			"scenario": "pub-core",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/pub-facade",
+			"scenario": "pub-facade",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"7cc1e5ccf860f730a5cf.module.wasm"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/pub-facade-sign",
+			"scenario": "pub-facade-sign",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"7cc1e5ccf860f730a5cf.module.wasm"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/pub-message",
+			"scenario": "pub-message",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"7cc1e5ccf860f730a5cf.module.wasm"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/pub-models",
+			"scenario": "pub-models",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/pub-symbol-all",
+			"scenario": "pub-symbol-all",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"7cc1e5ccf860f730a5cf.module.wasm"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/pub-tx",
+			"scenario": "pub-tx",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/no-crypto/int-address-id",
+			"scenario": "int-address-id",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/no-crypto/int-models",
+			"scenario": "int-models",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/no-crypto/int-tx",
+			"scenario": "int-tx",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/no-crypto/int-tx-hash",
+			"scenario": "int-tx-hash",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/no-crypto/int-tx-hash-verify",
+			"scenario": "int-tx-hash-verify",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"7cc1e5ccf860f730a5cf.module.wasm"
+			]
+		},
+		{
+			"id": "webpack/no-crypto/pub-address-id",
+			"scenario": "pub-address-id",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/no-crypto/pub-core",
+			"scenario": "pub-core",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/no-crypto/pub-facade",
+			"scenario": "pub-facade",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"7cc1e5ccf860f730a5cf.module.wasm"
+			]
+		},
+		{
+			"id": "webpack/no-crypto/pub-models",
+			"scenario": "pub-models",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/no-crypto/pub-tx",
+			"scenario": "pub-tx",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/published/baseline",
+			"scenario": "baseline",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/published/int-address-id",
+			"scenario": "int-address-id",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/published/int-models",
+			"scenario": "int-models",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/published/int-tx",
+			"scenario": "int-tx",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/published/int-tx-hash",
+			"scenario": "int-tx-hash",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/published/int-tx-hash-verify",
+			"scenario": "int-tx-hash-verify",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"7cc1e5ccf860f730a5cf.module.wasm"
+			]
+		},
+		{
+			"id": "webpack/published/pub-address-id",
+			"scenario": "pub-address-id",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"d364fb05feaa6336025d.module.wasm"
+			]
+		},
+		{
+			"id": "webpack/published/pub-all",
+			"scenario": "pub-all",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"7cc1e5ccf860f730a5cf.module.wasm"
+			]
+		},
+		{
+			"id": "webpack/published/pub-core",
+			"scenario": "pub-core",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/published/pub-facade",
+			"scenario": "pub-facade",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"7cc1e5ccf860f730a5cf.module.wasm"
+			]
+		},
+		{
+			"id": "webpack/published/pub-facade-sign",
+			"scenario": "pub-facade-sign",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"7cc1e5ccf860f730a5cf.module.wasm"
+			]
+		},
+		{
+			"id": "webpack/published/pub-message",
+			"scenario": "pub-message",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"7cc1e5ccf860f730a5cf.module.wasm"
+			]
+		},
+		{
+			"id": "webpack/published/pub-models",
+			"scenario": "pub-models",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"d364fb05feaa6336025d.module.wasm"
+			]
+		},
+		{
+			"id": "webpack/published/pub-symbol-all",
+			"scenario": "pub-symbol-all",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"7cc1e5ccf860f730a5cf.module.wasm"
+			]
+		},
+		{
+			"id": "webpack/published/pub-tx",
+			"scenario": "pub-tx",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"d364fb05feaa6336025d.module.wasm"
+			]
+		}
+	]
+}

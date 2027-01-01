@@ -66,3 +66,11 @@
 
 - コミットは利用者が依頼した場合に行う。メッセージは Conventional Commits 形式の日本語とする。
 - プッシュ、リモートリポジトリの設定変更、公開は、利用者の明示的な指示がある場合だけ行う。
+
+## スキル
+
+- `.agents/` は <https://github.com/ccHarvestasya/.agents> をGit Subtreeで取り込んだもの。このリポジトリでは編集せず、変更は上流で行う。
+- 使用するスキルは `git-commit` だけとする。作成、レビュー、進行管理のスキルは、利用者が指定した場合だけ使う。
+- `.claude/skills/` には、`git-commit` と、その参照先の共通資料（`project-common`、`human-common`）だけをリンクする。
+- 更新：作業ツリーがクリーンな状態で `git subtree pull --prefix=.agents https://github.com/ccHarvestasya/.agents.git main --squash` を実行する。
+- `.agents/AGENTS.md` は上流の開発用であり、このリポジトリには適用しない。

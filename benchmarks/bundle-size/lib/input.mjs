@@ -71,6 +71,8 @@ const expectedByOfficial = {
 	'pub-tx': { payload, roundTrip: payload },
 	'pub-address-id': addressId,
 	'pub-message': { isDecoded: true, message },
+	'pub-wallet': { ...hashed, isVerified: true, isDecoded: true, message },
+	'int-wallet': { ...hashed, isVerified: true, isDecoded: true, message },
 	'int-models': { payload },
 	'int-tx': { payload, roundTrip: payload },
 	'int-tx-hash': hashed,

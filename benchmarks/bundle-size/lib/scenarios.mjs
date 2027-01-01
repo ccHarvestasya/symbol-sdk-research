@@ -13,11 +13,13 @@ export const scenarios = [
 	{ id: 'pub-tx', kind: 'public', label: 'SymbolTransactionFactory（作成・シリアライズ・復元）' },
 	{ id: 'pub-address-id', kind: 'public', label: 'アドレスとID生成' },
 	{ id: 'pub-message', kind: 'public', label: 'KeyPair と MessageEncoder' },
+	{ id: 'pub-wallet', kind: 'public', label: '暗号化もSDKに含めた機能一式（作成、ハッシュ、署名検証、暗号化）' },
 	{ id: 'int-models', kind: 'internal', label: 'symbol/models.js のみ' },
 	{ id: 'int-tx', kind: 'internal', label: 'TransactionFactory' },
 	{ id: 'int-tx-hash', kind: 'internal', label: 'TransactionFactory、merkle、SHA3-256' },
 	{ id: 'int-tx-hash-verify', kind: 'internal', label: '上記と署名検証（Verifier）' },
 	{ id: 'int-address-id', kind: 'internal', label: 'アドレスとID生成' },
+	{ id: 'int-wallet', kind: 'internal', label: '暗号化もSDKに含めた機能一式（作成、ハッシュ、署名検証、暗号化）' },
 	{ id: 'fork-symbol-all', kind: 'fork', label: '派生版: ./symbol の全exportを保持' },
 	{ id: 'fork-core', kind: 'fork', label: '派生版: PublicKey と utils のみ' },
 	{ id: 'fork-facade', kind: 'fork', label: '派生版: SymbolFacade（作成・ハッシュ・署名対象の抽出）' },
@@ -25,7 +27,8 @@ export const scenarios = [
 	{ id: 'fork-models', kind: 'fork', label: '派生版: models のみ' },
 	{ id: 'fork-tx', kind: 'fork', label: '派生版: SymbolTransactionFactory' },
 	{ id: 'fork-address-id', kind: 'fork', label: '派生版: アドレスとID生成' },
-	{ id: 'fork-message', kind: 'fork', label: '派生版: KeyPair と MessageEncoder（Web Crypto）' }
+	{ id: 'fork-message', kind: 'fork', label: '派生版: KeyPair と MessageEncoder（Web Crypto）' },
+	{ id: 'fork-wallet', kind: 'fork', label: '派生版: 暗号化もSDKに含めた機能一式（作成、ハッシュ、署名検証、暗号化）' }
 ];
 
 // variant:

@@ -6,8 +6,8 @@
   "scripts": {
     "build": "node build.mjs",
     "verify": "node verify.mjs",
-    "report": "node report.mjs",
-    "all": "node build.mjs && node verify.mjs && node report.mjs"
+    "report": "node --max-old-space-size=3072 report.mjs",
+    "all": "node build.mjs && node verify.mjs && node --max-old-space-size=3072 report.mjs"
   },
   "dependencies": {
     "@jridgewell/trace-mapping": "0.3.31",

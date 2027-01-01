@@ -74,6 +74,14 @@
 			]
 		},
 		{
+			"id": "esbuild/assume-pure/fork-wallet",
+			"scenario": "fork-wallet",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
 			"id": "esbuild/assume-pure/int-address-id",
 			"scenario": "int-address-id",
 			"status": "ok",
@@ -108,6 +116,15 @@
 		{
 			"id": "esbuild/assume-pure/int-tx-hash-verify",
 			"scenario": "int-tx-hash-verify",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "esbuild/assume-pure/int-wallet",
+			"scenario": "int-wallet",
 			"status": "ok",
 			"loaded": [
 				"bundle.js",
@@ -189,6 +206,15 @@
 			"status": "ok",
 			"loaded": [
 				"bundle.js"
+			]
+		},
+		{
+			"id": "esbuild/assume-pure/pub-wallet",
+			"scenario": "pub-wallet",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
 			]
 		},
 		{
@@ -346,6 +372,14 @@
 			]
 		},
 		{
+			"id": "esbuild/published/fork-wallet",
+			"scenario": "fork-wallet",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
 			"id": "esbuild/published/int-address-id",
 			"scenario": "int-address-id",
 			"status": "ok",
@@ -380,6 +414,15 @@
 		{
 			"id": "esbuild/published/int-tx-hash-verify",
 			"scenario": "int-tx-hash-verify",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "esbuild/published/int-wallet",
+			"scenario": "int-wallet",
 			"status": "ok",
 			"loaded": [
 				"bundle.js",
@@ -467,6 +510,15 @@
 			]
 		},
 		{
+			"id": "esbuild/published/pub-wallet",
+			"scenario": "pub-wallet",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
 			"id": "rolldown/assume-pure/baseline",
 			"scenario": "baseline",
 			"status": "ok",
@@ -539,6 +591,14 @@
 			]
 		},
 		{
+			"id": "rolldown/assume-pure/fork-wallet",
+			"scenario": "fork-wallet",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
 			"id": "rolldown/assume-pure/int-address-id",
 			"scenario": "int-address-id",
 			"status": "ok",
@@ -573,6 +633,15 @@
 		{
 			"id": "rolldown/assume-pure/int-tx-hash-verify",
 			"scenario": "int-tx-hash-verify",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/int-wallet",
+			"scenario": "int-wallet",
 			"status": "ok",
 			"loaded": [
 				"bundle.js",
@@ -654,6 +723,15 @@
 			"status": "ok",
 			"loaded": [
 				"bundle.js"
+			]
+		},
+		{
+			"id": "rolldown/assume-pure/pub-wallet",
+			"scenario": "pub-wallet",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
 			]
 		},
 		{
@@ -811,6 +889,14 @@
 			]
 		},
 		{
+			"id": "rolldown/published/fork-wallet",
+			"scenario": "fork-wallet",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
 			"id": "rolldown/published/int-address-id",
 			"scenario": "int-address-id",
 			"status": "ok",
@@ -845,6 +931,15 @@
 		{
 			"id": "rolldown/published/int-tx-hash-verify",
 			"scenario": "int-tx-hash-verify",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
+			"id": "rolldown/published/int-wallet",
+			"scenario": "int-wallet",
 			"status": "ok",
 			"loaded": [
 				"bundle.js",
@@ -932,6 +1027,15 @@
 			]
 		},
 		{
+			"id": "rolldown/published/pub-wallet",
+			"scenario": "pub-wallet",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"a2e9c5c0231e3529.wasm"
+			]
+		},
+		{
 			"id": "webpack/assume-pure/baseline",
 			"scenario": "baseline",
 			"status": "ok",
@@ -1004,6 +1108,14 @@
 			]
 		},
 		{
+			"id": "webpack/assume-pure/fork-wallet",
+			"scenario": "fork-wallet",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
 			"id": "webpack/assume-pure/int-address-id",
 			"scenario": "int-address-id",
 			"status": "ok",
@@ -1038,6 +1150,15 @@
 		{
 			"id": "webpack/assume-pure/int-tx-hash-verify",
 			"scenario": "int-tx-hash-verify",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"7cc1e5ccf860f730a5cf.module.wasm"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/int-wallet",
+			"scenario": "int-wallet",
 			"status": "ok",
 			"loaded": [
 				"bundle.js",
@@ -1119,6 +1240,15 @@
 			"status": "ok",
 			"loaded": [
 				"bundle.js"
+			]
+		},
+		{
+			"id": "webpack/assume-pure/pub-wallet",
+			"scenario": "pub-wallet",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"7cc1e5ccf860f730a5cf.module.wasm"
 			]
 		},
 		{
@@ -1276,6 +1406,14 @@
 			]
 		},
 		{
+			"id": "webpack/published/fork-wallet",
+			"scenario": "fork-wallet",
+			"status": "ok",
+			"loaded": [
+				"bundle.js"
+			]
+		},
+		{
 			"id": "webpack/published/int-address-id",
 			"scenario": "int-address-id",
 			"status": "ok",
@@ -1310,6 +1448,15 @@
 		{
 			"id": "webpack/published/int-tx-hash-verify",
 			"scenario": "int-tx-hash-verify",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"7cc1e5ccf860f730a5cf.module.wasm"
+			]
+		},
+		{
+			"id": "webpack/published/int-wallet",
+			"scenario": "int-wallet",
 			"status": "ok",
 			"loaded": [
 				"bundle.js",
@@ -1394,6 +1541,15 @@
 			"loaded": [
 				"bundle.js",
 				"d364fb05feaa6336025d.module.wasm"
+			]
+		},
+		{
+			"id": "webpack/published/pub-wallet",
+			"scenario": "pub-wallet",
+			"status": "ok",
+			"loaded": [
+				"bundle.js",
+				"7cc1e5ccf860f730a5cf.module.wasm"
 			]
 		}
 	]

@@ -1,0 +1,8 @@
+{
+	"name": "prototype-b2-check",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"description": "B2案の試作と公式SDKの出力を比べる調査用の検証。製品用ではない",
+	"license": "MIT"
+}

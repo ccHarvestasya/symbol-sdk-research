@@ -1,0 +1,15 @@
+{
+  "name": "symbol-sdk-research-b2",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "B2案の試作（調査用）。公式symbol-sdkの公開APIに、SymbolFacadeにしかない計算を加える。製品用ではない",
+  "license": "MIT",
+  "exports": "./src/index.js",
+  "sideEffects": ["./entries/*.js"],
+  "dependencies": {
+    "@noble/curves": "2.5.2",
+    "@noble/hashes": "2.3.0",
+    "symbol-sdk": "3.3.3"
+  }
+}

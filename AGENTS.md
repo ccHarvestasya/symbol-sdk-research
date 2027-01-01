@@ -67,8 +67,9 @@
 | 文書、エージェント指示のみ | 相対リンクの参照先、文書間の状態の一致、空白エラー（`git diff --check`、未追跡ファイルは内容を直接確認）を確認する |
 | `benchmarks/bundle-size/` | 同ディレクトリで `node build.mjs`、`CHROMIUM_PATH=<Chromiumの場所> node verify.mjs`、`node --max-old-space-size=3072 report.mjs` を実行する |
 | `tests/sdk-interop/` | 同ディレクトリで `SYMBOL_REPO=<公式リポジトリ> node verify.mjs`、`CHROMIUM_PATH=<Chromiumの場所> node browser.mjs` を実行し、`results/` の差分を確認する |
-| `benchmarks/runtime/` | 同ディレクトリで `node build.mjs`、`node run.mjs --part=N1 --blocks=1 --pilot` と `--part=ops`、`--part=verify`、`--part=judge` の試行、`node report.mjs` を実行する（環境変数は同ディレクトリの `README.md`）。計測条件に影響する変更では、`run-session.sh` で計測し直す |
-| `prototypes/`、その他の `tests/` と `benchmarks/` | 未定義。コードを追加するときにコマンドを決め、ここに記載する |
+| `benchmarks/runtime/` | 同ディレクトリで `node build.mjs`、`node run.mjs --part=N1 --blocks=1 --pilot` と `--part=ops`、`--part=verify`、`--part=judge` の試行、`node report.mjs` を実行する（環境変数は同ディレクトリの `README.md`）。試作を含む項目（`b2-`）に影響する変更では、その試行と `node report-b2.mjs` も実行する。計測条件に影響する変更では、`run-session.sh` または `run-b2.sh` で計測し直す |
+| `prototypes/b2/`、`tests/prototype-b2/` | `prototypes/b2/` で `node build.mjs`、`tests/prototype-b2/` で `SYMBOL_REPO=<公式リポジトリ> ADAPTER_REPO=<kusabit-sss-adapter> node verify.mjs` を実行する。バンドルが変わる変更では、`benchmarks/runtime/` で `b2-judge`、`b2-N1`、`b2-memory` の試行も行う |
+| その他の `prototypes/`、`tests/` と `benchmarks/` | 未定義。コードを追加するときにコマンドを決め、ここに記載する |
 
 実行していない検証を成功と報告しない。未実行の検証は理由とともに報告する。
 

@@ -1,0 +1,16 @@
+{
+	"ブラウザ": "156.0.8078.4",
+	"localhost": {
+		"isSecureContext": true,
+		"正しい暗号文": {
+			"isDecoded": true
+		},
+		"壊れた暗号文": {
+			"例外": "OperationError: \"\""
+		}
+	},
+	"insecure.test": {
+		"isSecureContext": false,
+		"暗号化で例外": "TypeError: Cannot read properties of undefined (reading 'importKey')"
+	}
+}

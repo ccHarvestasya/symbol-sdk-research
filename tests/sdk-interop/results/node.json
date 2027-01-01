@@ -1,0 +1,221 @@
+{
+	"派生版: モデルの往復とハッシュ": {
+		"件数": 100,
+		"一致": 100,
+		"不一致の例": []
+	},
+	"派生版: アドレス（公式ベクター）": {
+		"件数": 10000,
+		"一致": 10000,
+		"不一致の例": []
+	},
+	"派生版: 署名（公式ベクター、先頭500件）": {
+		"件数": 500,
+		"一致": 500,
+		"不一致の例": []
+	},
+	"派生版: モザイクID（公式ベクター、先頭500件）": {
+		"件数": 500,
+		"一致": 500,
+		"不一致の例": []
+	},
+	"手数料（送金、倍率100）": {
+		"連署0件": {
+			"公式": "16000",
+			"派生版": "16000"
+		},
+		"連署1件": {
+			"公式": "26400",
+			"派生版": "16104"
+		},
+		"連署3件": {
+			"公式": "47200",
+			"派生版": "16312"
+		}
+	},
+	"派生版: ニーモニックからの鍵導出（公式ベクター）": {
+		"件数": 96,
+		"一致": 96,
+		"不一致の例": []
+	},
+	"不正なニーモニック（チェックサム不一致）を渡した場合": {
+		"公式": "例外: Mnemonic string is invalid: abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon aban",
+		"派生版": "エラーにならず、鍵を返す"
+	},
+	"公開APIの差": {
+		"公式だけ（.）": [],
+		"派生版だけ（.）": [],
+		"公式だけ（./symbol）": [],
+		"派生版だけ（./symbol）": []
+	},
+	"派生版: 暗号化": {
+		"公式で暗号化し派生版で復号": true,
+		"派生版で暗号化し公式で復号": true,
+		"壊れた暗号文（公式、Node.js）": false,
+		"壊れた暗号文（派生版、Node.js）": false
+	},
+	"v2 2.0.4: 復元して署名（公式ベクター100件）": {
+		"成功": 45,
+		"失敗": {
+			"AggregateBondedTransactionV3: 本体が変わる": 48,
+			"AggregateBondedTransactionV1: 本体が変わる": 1,
+			"AggregateCompleteTransactionV1: 本体が変わる": 1,
+			"AggregateCompleteTransactionV2: 本体が変わる": 1,
+			"AggregateCompleteTransactionV3: 本体が変わる": 1,
+			"TransferTransactionV1: 本体が変わる": 3
+		}
+	},
+	"v2 2.0.4: メッセージの保持": {
+		"空": {
+			"転送": true,
+			"アグリゲートv3の内部": false
+		},
+		"平文（0x00とUTF-8）": {
+			"転送": true,
+			"アグリゲートv3の内部": false
+		},
+		"印（0x00）だけ": {
+			"転送": false,
+			"アグリゲートv3の内部": false
+		},
+		"0x00とUTF-8ではないバイト列": {
+			"転送": false,
+			"アグリゲートv3の内部": false
+		},
+		"印のないUTF-8": {
+			"転送": false,
+			"アグリゲートv3の内部": false
+		},
+		"v3のencodeの出力": {
+			"転送": false,
+			"アグリゲートv3の内部": false
+		},
+		"v3のencodeDeprecatedの出力": {
+			"転送": true,
+			"アグリゲートv3の内部": false
+		},
+		"委任ハーベストの要求（132バイト）": {
+			"転送": true,
+			"アグリゲートv3の内部": false
+		}
+	},
+	"v2 2.0.4: 依頼と異なるアカウントで署名": {
+		"署名者がBに置き換わる": true,
+		"公式v3の署名検証": true
+	},
+	"v2 2.0.4: 連署": {
+		"アグリゲートv2": {
+			"復元で元の署名が保たれる": true,
+			"対象のハッシュが公式v3と一致": true,
+			"連署が有効": true
+		},
+		"アグリゲートv3": {
+			"復元で元の署名が保たれる": true,
+			"対象のハッシュが公式v3と一致": false,
+			"連署が有効": false
+		}
+	},
+	"v2 2.0.4: 暗号化": {
+		"v2が返す文字列の先頭に01が付く": false,
+		"v2で暗号化し、01を補ったバイト列をv3のtryDecodeで復号": true,
+		"v2の送信形式（01と16進文字列）をv3のtryDecodeで復号": false,
+		"v2の送信形式をv3のtryDecodeDeprecatedで復号": true,
+		"v3のencodeの出力から先頭の01を除き、v2で復号": true,
+		"v3のencodeの出力をそのままv2で復号": false,
+		"v3のencodeDeprecatedの出力から先頭の01を除き、v2で復号": true
+	},
+	"v2 2.0.7: 復元して署名（公式ベクター100件）": {
+		"成功": 94,
+		"失敗": {
+			"AggregateBondedTransactionV1: 本体が変わる": 1,
+			"AggregateBondedTransactionV2: 本体が変わる": 1,
+			"AggregateCompleteTransactionV1: 本体が変わる": 1,
+			"AggregateCompleteTransactionV2: 本体が変わる": 1,
+			"TransferTransactionV1: 本体が変わる": 1,
+			"AggregateBondedTransactionV3: 本体が変わる": 1
+		}
+	},
+	"v2 2.0.7: メッセージの保持": {
+		"空": {
+			"転送": true,
+			"アグリゲートv3の内部": true
+		},
+		"平文（0x00とUTF-8）": {
+			"転送": true,
+			"アグリゲートv3の内部": true
+		},
+		"印（0x00）だけ": {
+			"転送": false,
+			"アグリゲートv3の内部": false
+		},
+		"0x00とUTF-8ではないバイト列": {
+			"転送": false,
+			"アグリゲートv3の内部": false
+		},
+		"印のないUTF-8": {
+			"転送": true,
+			"アグリゲートv3の内部": true
+		},
+		"v3のencodeの出力": {
+			"転送": false,
+			"アグリゲートv3の内部": false
+		},
+		"v3のencodeDeprecatedの出力": {
+			"転送": true,
+			"アグリゲートv3の内部": true
+		},
+		"委任ハーベストの要求（132バイト）": {
+			"転送": true,
+			"アグリゲートv3の内部": true
+		}
+	},
+	"v2 2.0.7: 依頼と異なるアカウントで署名": {
+		"署名者がBに置き換わる": true,
+		"公式v3の署名検証": true
+	},
+	"v2 2.0.7: 連署": {
+		"アグリゲートv2": {
+			"復元で元の署名が保たれる": true,
+			"対象のハッシュが公式v3と一致": false,
+			"連署が有効": false
+		},
+		"アグリゲートv3": {
+			"復元で元の署名が保たれる": true,
+			"対象のハッシュが公式v3と一致": true,
+			"連署が有効": true
+		}
+	},
+	"v2 2.0.7: 暗号化": {
+		"v2が返す文字列の先頭に01が付く": false,
+		"v2で暗号化し、01を補ったバイト列をv3のtryDecodeで復号": true,
+		"v2の送信形式（01と16進文字列）をv3のtryDecodeで復号": false,
+		"v2の送信形式をv3のtryDecodeDeprecatedで復号": true,
+		"v3のencodeの出力から先頭の01を除き、v2で復号": true,
+		"v3のencodeの出力をそのままv2で復号": false,
+		"v3のencodeDeprecatedの出力から先頭の01を除き、v2で復号": true
+	},
+	"アグリゲートv3を署名後に改変": {
+		"改変なし": {
+			"署名検証": true,
+			"ハッシュが元と同じ": true,
+			"transactionsHashの再計算が一致": true
+		},
+		"手数料（署名対象）": {
+			"署名検証": false,
+			"ハッシュが元と同じ": false,
+			"transactionsHashの再計算が一致": true
+		},
+		"埋め込みトランザクションの内容": {
+			"署名検証": true,
+			"ハッシュが元と同じ": true,
+			"transactionsHashの再計算が一致": false
+		},
+		"本体の予約領域（104バイト目から）": "例外: Invalid value of reserved field (1)",
+		"先頭の予約領域（4バイト目から）": "例外: Invalid value of reserved field (1)",
+		"無効な連署を追加": {
+			"署名検証": true,
+			"ハッシュが元と同じ": true,
+			"transactionsHashの再計算が一致": true
+		}
+	}
+}

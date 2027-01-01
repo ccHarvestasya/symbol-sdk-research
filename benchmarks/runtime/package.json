@@ -1,0 +1,6 @@
+{
+  "name": "symbol-sdk-research-runtime",
+  "private": true,
+  "type": "module",
+  "description": "公式symbol-sdkと派生版の実行時性能の計測（調査用）。依存は ../bundle-size のものを使う"
+}

@@ -67,6 +67,7 @@
 | 文書、エージェント指示のみ | 相対リンクの参照先、文書間の状態の一致、空白エラー（`git diff --check`、未追跡ファイルは内容を直接確認）を確認する |
 | `benchmarks/bundle-size/` | 同ディレクトリで `node build.mjs`、`CHROMIUM_PATH=<Chromiumの場所> node verify.mjs`、`node report.mjs` を実行する |
 | `tests/sdk-interop/` | 同ディレクトリで `SYMBOL_REPO=<公式リポジトリ> node verify.mjs`、`CHROMIUM_PATH=<Chromiumの場所> node browser.mjs` を実行し、`results/` の差分を確認する |
+| `benchmarks/runtime/` | 同ディレクトリで `node build.mjs`、`node run.mjs --part=N1 --blocks=1 --pilot` と `--part=ops`、`--part=verify`、`--part=judge` の試行、`node report.mjs` を実行する（環境変数は同ディレクトリの `README.md`）。計測条件に影響する変更では、`run-session.sh` で計測し直す |
 | `prototypes/`、その他の `tests/` と `benchmarks/` | 未定義。コードを追加するときにコマンドを決め、ここに記載する |
 
 実行していない検証を成功と報告しない。未実行の検証は理由とともに報告する。
